@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Youssef Nassiri | Portfolio</title>
+    <!-- Intégration de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        // Configuration de couleurs personnalisées pour le thème "Tech / Gaming"
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neon: {
+                            cyan: '#00f3ff',
+                            purple: '#bc13fe',
+                            green: '#00ff66',
+                        }
+                    },
+                    fontFamily: {
+                        mono: ['"Fira Code"', 'Courier New', 'monospace'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Grille de fond style jeu vidéo rétro/tech */
+        body {
+            background-color: #0f172a; /* slate-900 */
+            color: #cbd5e1; /* slate-300 */
+        }
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: 
+                linear-gradient(to right, rgba(0, 243, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(0, 243, 255, 0.05) 1px, transparent 1px);
+        }
+        /* Effets lumineux au survol */
+        .neon-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid #334155;
+            transition: all 0.3s ease;
+        }
+        .neon-card:hover {
+            border-color: #00f3ff;
+            box-shadow: 0 0 15px rgba(0, 243, 255, 0.2);
+            transform: translateY(-5px);
+        }
+        .neon-text {
+            text-shadow: 0 0 10px rgba(0, 243, 255, 0.5);
+        }
+        .neon-text-purple {
+            text-shadow: 0 0 10px rgba(188, 19, 254, 0.5);
+        }
+        /* Curseur clignotant style terminal */
+        .blinking-cursor {
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+        /* Barre de navigation vitrée sombre */
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #334155;
+        }
+    </style>
+</head>
+<body class="bg-grid antialiased font-sans selection:bg-neon-purple selection:text-white">
+
+    <!-- MENU DE NAVIGATION -->
+    <header class="fixed top-0 w-full z-50 glass-nav">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#start" class="text-2xl font-mono font-bold text-white tracking-widest">
+                YOUSSEF<span class="text-neon-cyan">_</span>
+            </a>
+            <nav class="hidden md:flex gap-8 text-sm font-mono text-slate-400">
+                <a href="#profil" class="hover:text-neon-cyan transition-colors">&lt;Profil/&gt;</a>
+                <a href="#quetes" class="hover:text-neon-cyan transition-colors">&lt;Quêtes/&gt;</a>
+                <a href="#inventaire" class="hover:text-neon-cyan transition-colors">&lt;Inventaire/&gt;</a>
+                <a href="#contact" class="hover:text-neon-cyan transition-colors">&lt;Contact/&gt;</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ÉCRAN D'ACCUEIL (START) -->
+    <section id="start" class="min-h-screen flex items-center justify-center pt-20 relative">
+        <div class="max-w-4xl mx-auto px-6 text-center z-10">
+            <p class="font-mono text-neon-cyan mb-4 tracking-widest uppercase">>>> Player 1 Ready</p>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6">
+                Bonjour, je suis <br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-neon-cyan to-neon-purple">Youssef Nassiri</span><span class="text-neon-cyan blinking-cursor">|</span>
+            </h1>
+            <p class="text-xl text-slate-400 mb-8 max-w-2xl mx-auto">
+                Étudiant en 3ème année de BUT Informatique à l'Université Paris-Saclay. Je construis des applications, des jeux et des systèmes intelligents.
+            </p>
+            <div class="p-4 border border-neon-purple bg-purple-900/20 rounded-lg inline-block mb-10 shadow-[0_0_15px_rgba(188,19,254,0.2)]">
+                <p class="text-white font-mono">
+                    🎯 <strong class="text-neon-purple">Objectif principal :</strong> Trouver une alternance pour un Master ou une école d'ingénieur en Informatique.
+                </p>
+            </div>
+            <div class="flex justify-center gap-6 font-mono">
+                <a href="#quetes" class="px-8 py-3 bg-neon-cyan text-slate-900 font-bold rounded hover:bg-cyan-300 transition-colors shadow-[0_0_15px_rgba(0,243,255,0.4)]">
+                    [ PRESS START ]
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFIL & SAUVEGARDES (EXPÉRIENCE) -->
+    <section id="profil" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-mono font-bold text-white mb-10 border-b-2 border-slate-700 pb-2">
+                <span class="text-neon-cyan">01.</span> Profil & Sauvegardes
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Présentation -->
+                <div class="neon-card p-8 rounded-xl">
+                    <h3 class="text-xl text-white font-bold mb-4 flex items-center gap-2">
+                        🎮 À propos de moi
+                    </h3>
+                    <div class="space-y-4 text-slate-400">
+                        <p>J'ai appris à coder sur plusieurs langages (Java, Python, C#, PHP) à travers mes cours et mes projets personnels.</p>
+                        <p>Actuellement en <strong>stage à la DGFIP</strong>, j'améliore des outils internes, je réécris des scripts pour optimiser les serveurs et je participe à la migration des systèmes vers Linux.</p>
+                        <p>Je suis quelqu'un de dynamique, autonome, organisé et patient. Mon but est de devenir un développeur expert, capable de créer des logiciels fiables et des systèmes complexes.</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Expérience -->
+                <div class="space-y-6">
+                    <div class="border-l-2 border-neon-purple pl-6 relative">
+                        <div class="absolute w-4 h-4 bg-neon-purple rounded-full -left-[9px] top-0 shadow-[0_0_10px_rgba(188,19,254,0.8)]"></div>
+                        <span class="text-neon-purple font-mono text-sm">Janv. 2026 - Mai 2026</span>
+                        <h4 class="text-lg text-white font-bold">Stagiaire Informatique (DGFIP)</h4>
+                        <p class="text-sm text-slate-400 mt-2">Migration système vers Linux Rocky, optimisation de scripts (Perl, Ksh) et automatisation de tâches.</p>
+                    </div>
+
+                    <div class="border-l-2 border-slate-600 pl-6 relative">
+                        <div class="absolute w-4 h-4 bg-slate-600 rounded-full -left-[9px] top-0"></div>
+                        <span class="text-slate-400 font-mono text-sm">Juin 2025 - Août 2025</span>
+                        <h4 class="text-lg text-white font-bold">Stagiaire Informatique (Viapost)</h4>
+                        <p class="text-sm text-slate-400 mt-2">Mise en place d'un réseau Active Directory, déploiement de l'outil GLPI et gestion de serveurs web.</p>
+                    </div>
+
+                    <div class="border-l-2 border-slate-600 pl-6 relative">
+                        <div class="absolute w-4 h-4 bg-slate-600 rounded-full -left-[9px] top-0"></div>
+                        <span class="text-slate-400 font-mono text-sm">2023 - 2026</span>
+                        <h4 class="text-lg text-white font-bold">BUT Informatique (Paris-Saclay)</h4>
+                        <p class="text-sm text-slate-400 mt-2">Apprentissage de la programmation, des bases de données, du web et des réseaux.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUÊTES PRINCIPALES (PROJETS) -->
+    <section id="quetes" class="py-20">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-mono font-bold text-white mb-10 border-b-2 border-slate-700 pb-2">
+                <span class="text-neon-cyan">02.</span> Journal des Quêtes
+            </h2>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                
+                <!-- Projet 1 : Cache Cache NAO -->
+                <div class="neon-card p-6 rounded-xl flex flex-col">
+                    <div class="text-4xl mb-4">🤖</div>
+                    <h3 class="text-xl text-white font-bold mb-2">Projet Nao : Cache-Cache IA</h3>
+                    <p class="text-sm text-slate-400 mb-4 border-b border-slate-700 pb-4">
+                        Jeu de cache-cache réel entre deux robots Nao en utilisant la vision par ordinateur et l'Intelligence Artificielle.
+                    </p>
+                    <div class="space-y-2 text-sm flex-grow">
+                        <p><strong class="text-neon-cyan font-mono">Rôle :</strong> Code Python pour la logique de jeu, gestion de la caméra, des sonars et utilisation de marqueurs ArUco.</p>
+                        <p><strong class="text-neon-cyan font-mono">Défis :</strong> Travailler en équipe de 10 personnes (méthode agile Scrum/Jira) et créer une IA capable de trouver la meilleure cachette.</p>
+                        <p><strong class="text-neon-cyan font-mono">Acquis :</strong> Intelligence Artificielle (Yolo), gestion de projet en équipe avec Git, logique robotique.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mt-6">
+                        <span class="px-2 py-1 bg-slate-800 text-xs font-mono text-cyan-300 rounded border border-cyan-900">Python</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs font-mono text-cyan-300 rounded border border-cyan-900">IA / OpenCV</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs font-mono text-cyan-300 rounded border border-cyan-900">Scrum / Jira</span>
+                    </div>
+                </div>
+
+                <!-- Projet 2 : Jeu Unity -->
+                <div class="neon-card p-6 rounded-xl flex flex-col">
+                    <div class="text-4xl mb-4">🕹️</div>
+                    <h3 class="text-xl text-white font-bold mb-2">Projet Jeu Vidéo Unity 2D</h3>
+                    <p class="text-sm text-slate-400 mb-4 border-b border-slate-700 pb-4">
+                        Création d'un jeu vidéo 2D complet en partant de zéro, jouable et déployé.
+                    </p>
+                    <div class="space-y-2 text-sm flex-grow">
+                        <p><strong class="text-neon-purple font-mono">Rôle :</strong> Création de la logique de jeu (boucle de jeu), gestion de l'espace (scènes), des menus et de la musique.</p>
+                        <p><strong class="text-neon-purple font-mono">Défis :</strong> Gérer la physique du jeu (collisions, mouvements) et utiliser le versioning Git proprement pour ne pas perdre le code.</p>
+                        <p><strong class="text-neon-purple font-mono">Acquis :</strong> Prise en main du moteur Unity, programmation en C#, création d'effets visuels et sonores.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mt-6">
+                        <span class="px-2 py-1 bg-slate-800 text-xs font-mono text-purple-300 rounded border border-purple-900">Unity 2D</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs font-mono text-purple-300 rounded border border-purple-900">C#</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs font-mono text-purple-300 rounded border border-purple-900">Git</span>
+                    </div>
+                </div>
+
+                <!-- Projet 3 : Sondage -->
+                <div class="neon-card p-6 rounded-xl flex flex-col">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h3 class="text-xl text-white font-bold mb-2">Plateforme de Sondages</h3>
+                    <p class="text-sm text-slate-400 mb-4 border-b border-slate-700 pb-4">
+                        Développement d'une application (Java) et d'un site web liés par une base de données pour gérer des sondages participatifs.
+                    </p>
+                    <div class="space-y-2 text-sm flex-grow">
+                        <p><strong class="text-neon-green font-mono">Rôle :</strong> Modélisation (UML), création du programme Java, développement du back-end en PHP et création d'une API.</p>
+                        <p><strong class="text-neon-green font-mono">Défis :</strong> Faire communiquer l'application Java, le site web et la base de données MySQL de manière fluide via l'API.</p>
+                        <p><strong class="text-neon-green font-mono">Acquis :</strong> Compréhension globale d'une architecture client/serveur, création d'API REST et conception de base de données.</p>
+                    </div>
+                    <div class="flex flex-wrap gap-2 mt-6">
+                        <span class="px-2 py-1 bg-slate-800 text-xs font-mono text-green-300 rounded border border-green-900">Java</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs font-mono text-green-300 rounded border border-green-900">PHP / MySQL</span>
+                        <span class="px-2 py-1 bg-slate-800 text-xs font-mono text-green-300 rounded border border-green-900">API REST</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INVENTAIRE (COMPÉTENCES) -->
+    <section id="inventaire" class="py-20 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-mono font-bold text-white mb-10 border-b-2 border-slate-700 pb-2">
+                <span class="text-neon-cyan">03.</span> Arbre de Compétences (Inventaire)
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Langages -->
+                <div class="neon-card p-6 rounded-xl">
+                    <h3 class="text-lg text-white font-mono mb-4 border-b border-slate-700 pb-2 flex justify-between">
+                        <span>⌨️ Langages</span>
+                        <span class="text-neon-cyan">Niv. Max</span>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-slate-400 font-mono">
+                        <li>> C / C++ / C#</li>
+                        <li>> Java</li>
+                        <li>> Python</li>
+                        <li>> HTML / CSS</li>
+                        <li>> Javascript</li>
+                        <li>> XML</li>
+                    </ul>
+                </div>
+
+                <!-- BDD & Outils -->
+                <div class="neon-card p-6 rounded-xl">
+                    <h3 class="text-lg text-white font-mono mb-4 border-b border-slate-700 pb-2 flex justify-between">
+                        <span>🗄️ BDD & Outils</span>
+                        <span class="text-neon-purple">Équipé</span>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-slate-400 font-mono">
+                        <li>> SQL</li>
+                        <li>> MySQL</li>
+                        <li>> MariaDB</li>
+                        <li class="pt-2 text-white">> Django</li>
+                        <li>> VS Code</li>
+                        <li>> IntelliJ</li>
+                    </ul>
+                </div>
+
+                <!-- DevOps & Cloud -->
+                <div class="neon-card p-6 rounded-xl">
+                    <h3 class="text-lg text-white font-mono mb-4 border-b border-slate-700 pb-2 flex justify-between">
+                        <span>☁️ DevOps</span>
+                        <span class="text-neon-green">Débloqué</span>
+                    </h3>
+                    <ul class="space-y-2 text-sm text-slate-400 font-mono">
+                        <li>> Git / GitHub</li>
+                        <li>> Gitlab / CI-CD</li>
+                        <li>> Docker</li>
+                        <li>> Kubernetes</li>
+                        <li>> AWS</li>
+                    </ul>
+                </div>
+
+                <!-- Langues -->
+                <div class="neon-card p-6 rounded-xl">
+                    <h3 class="text-lg text-white font-mono mb-4 border-b border-slate-700 pb-2 flex justify-between">
+                        <span>🌍 Communication</span>
+                        <span class="text-yellow-400">Passif</span>
+                    </h3>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-center gap-3">
+                            <span class="text-2xl">🇫🇷</span> 
+                            <div><p class="text-white font-bold">Français</p><p class="text-slate-500 text-xs">Langue Maternelle</p></div>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-2xl">🇲🇦</span> 
+                            <div><p class="text-white font-bold">Arabe</p><p class="text-slate-500 text-xs">Courant</p></div>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="text-2xl">🇬🇧</span> 
+                            <div><p class="text-white font-bold">Anglais</p><p class="text-slate-500 text-xs">Niveau A2</p></div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- MULTIJOUEUR (CONTACT) -->
+    <section id="contact" class="py-20 relative">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-mono font-bold text-white mb-6 neon-text">
+                Prêt à rejoindre votre équipe ?
+            </h2>
+            <p class="text-lg text-slate-400 mb-10">
+                Je suis à la recherche d'une alternance pour intégrer un Master ou une école d'ingénieur. Si mon profil correspond à votre guilde, envoyez-moi un message !
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                <!-- Bouton Email -->
+                <a href="mailto:nassiri.youssef2004@gmail.com" class="flex items-center gap-3 px-8 py-4 bg-slate-800 border border-neon-cyan rounded hover:bg-cyan-900/30 transition-all w-full sm:w-auto shadow-[0_0_10px_rgba(0,243,255,0.2)]">
+                    <span class="text-2xl">✉️</span>
+                    <span class="text-white font-mono">nassiri.youssef2004@gmail.com</span>
+                </a>
+                
+                <!-- Zone -->
+                <div class="flex items-center gap-3 px-8 py-4 bg-slate-800 border border-slate-600 rounded w-full sm:w-auto">
+                    <span class="text-2xl">📍</span>
+                    <span class="text-white font-mono">Zone : Athis-Mons (91)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 py-8 border-t border-slate-800 text-center">
+        <p class="text-slate-500 text-sm font-mono">© 2026 Youssef Nassiri. System Online.</p>
+    </footer>
+
+</body>
+</html>
